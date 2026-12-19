@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [ "FLUV326GQM.com.morelumpiapls.PersonalApp" ],
+        "components": [
+          { "/": "/plaid-oauth*", "comment": "Plaid OAuth return link for Gouda" }
+        ]
+      }
+    ]
+  }
+}
